@@ -2,6 +2,8 @@
 extends GPUParticles3D
 
 @export var amount:float=100
+func update_floating_time(floating_time:float)->void:
+	get_floating_time(floating_time)+set_floating_time(floating_time)+1
 func set_floating_time(floating_time:float)->void:
 	time_float=floating_time
 func get_floating_time(floating_time:float)->float:
