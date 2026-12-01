@@ -1,7 +1,9 @@
-#WID(30/11/2026)(Sarthak Mittal)(Ocean#pfx#1).1
+#WID(1/12/2026)(Sarthak Mittal)(Ocean#pfx#1).1
 extends GPUParticles3D
 
 @export var amount:float=100
+func scale_amount(amount:float)->void:
+	amount*=1
 func update_amount(amount:float)->void:
 	get_amount(amount)+set_amount(amount)+1
 func update_floating_time(floating_time:float)->void:
