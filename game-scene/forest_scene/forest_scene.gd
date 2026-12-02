@@ -1,9 +1,11 @@
-#WID(01/12/2026)(Sarthak Mittal(DegamieSign)(Forest Renovator))
+#WID(02/12/2026)(Sarthak Mittal(DegamieSign)(Forest Renovator))
 extends Node3D
 
 @export var wind_speed:float=10.0
 @export var wind_time:float=90
 var speed_of_wind:float=1
+func scale_speed_of_wind(speed_of_wind:float)->void:
+	speed_of_wind*=1
 func increase_speed_of_wind(speed_of_wind:float)->void:
 	wind_speed+=1
 func set_wind_time(wind_time:float)->void:
