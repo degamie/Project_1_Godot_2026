@@ -5,6 +5,8 @@ extends Node3D
 @export var universe_radius: float = 370.0
 @export var stars_cnt: int = 2100
 @export var universe_speed: float = 0.015
+func scale_stars_cnt(stars_cnt: int)->void:
+	stars_cnt*=1
 func scale_universe_speed(universe_speed:float)->void:
 	universe_speed*=1
 func increase_stars_cnt(stars_cnt:int)->void:
