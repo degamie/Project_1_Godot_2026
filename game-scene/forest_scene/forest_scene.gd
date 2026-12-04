@@ -1,9 +1,40 @@
-#WID(02/12/2026)(Sarthak Mittal(DegamieSign)(Forest Renovator))
+#WID(04/12/2026)(Sarthak Mittal(DegamieSign)(Forest Renovator))
 extends Node3D
 
 @export var wind_speed:float=10.0
 @export var wind_time:float=90
+@export var optimize_wind: bool = true
 var speed_of_wind:float=1
+var optimized_speed:float=8.0
+var wind_variation:float=10.0
+func _ready()->void:
+	optimized_speed=speed_of_wind
+func optimize_wind_speed(delta:float)->void:
+	if not optimize_wind:
+		return wind_speed
+	optimized_speed=clampf(
+			   target_wind_speed,
+		min_wind_speed,
+		max_wind_speed
+	)
+
+	# Add natural wind variation
+	wind_variation = randf_range(
+		-turbulence,
+		turbulence
+	)
+
+	wind_speed = clampf(
+		optimized_speed + wind_variation,
+		min_wind_speed,
+		max_wind_speed
+	)
+
+	return wind_speed
+
+
+func _process(delta: float) -> void:
+	optimize_wind_speed(delta)
 func scale_speed_of_wind(speed_of_wind:float)->void:
 	speed_of_wind*=1
 func increase_speed_of_wind(speed_of_wind:float)->void:
