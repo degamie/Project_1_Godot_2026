@@ -1,10 +1,16 @@
-#WID(4/12/2026)(Sarthak Mittal)(DegamieSign)(Universe Scene)(Star field Creation)
+#WID(5/12/2026)(Sarthak Mittal)(DegamieSign)(Universe Scene)(Star field Creation)
 extends Node3D
 
 @export_group("Universe Settings")
 @export var universe_radius: float = 370.0
 @export var stars_cnt: int = 2100
 @export var universe_speed: float = 0.015
+func stars_cnt_enhancement(stars_cnt: int )->int:
+	while(stars_cnt!=0):
+		if(stars_cnt>0):cache_stars+=stars_cnt
+		else: cache_stars=0
+	return cache_stars
+	
 func update_by_universe_speed(universe_speed:float)->void:
 	get_universe_speed(universe_speed)+set_universe_speed(universe_speed)+1
 func scale_stars_cnt(stars_cnt: int)->void:
