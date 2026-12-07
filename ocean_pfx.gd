@@ -2,6 +2,13 @@
 extends GPUParticles3D
 
 @export var amount:float=100
+func check_amount(amount:float)->float:
+	while(amount!=0):
+		if(amount>=0):
+			get_amount(amount)
+		else: 
+			get_amount(0)
+	return amount
 func increase_amount(amount:float)->void:
 	amount+=1
 func scale_floating_time(floating_time:float)->void:
