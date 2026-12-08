@@ -1,10 +1,12 @@
-#WID(7/12/2026)(Sarthak Mittal)(DegamieSign)(Universe Scene)(Stars Count Scalability)
+#WID(8/12/2026)(Sarthak Mittal)(DegamieSign)(Universe Scene)(Stars Count Scalability)
 extends Node3D
 
 @export_group("Universe Settings")
 @export var universe_radius: float = 370.0
 @export var stars_cnt: int = 2100
 @export var universe_speed: float = 0.015
+func set_universe_speed(universe_speed: float)->void:
+	universe_speed=speed_of_universe
 func scale_stars_cnt(stars_cnt: int)->void:
 	stars_cnt*=1
 func increase_universe_speed(universe_speed: float)->void:
