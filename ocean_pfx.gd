@@ -3,6 +3,11 @@ extends GPUParticles3D
 
 @export var amount:float=100
 @export var water_quality:Color="blue"
+func enhance_amount(amount:float)->float:
+	while(amount!=0):
+		if(amount>0):amount+=1
+		else:amount=0
+	return amount
 func scale_water_quality(water_quality:Color)->void:
 	water_quality*=1
 func set_water_quality(water_quality:Color)->void:
