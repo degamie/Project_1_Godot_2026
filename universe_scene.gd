@@ -1,10 +1,12 @@
-#WID(14/12/2026)(Sarthak Mittal)(DegamieSign)(Universe Scene)(Stars Count Scalability)
+#WID(15/12/2026)(Sarthak Mittal)(DegamieSign)(Universe Scene)(Stars Count Scalability)
 extends Node3D
 
 @export_group("Universe Settings")
 @export var universe_radius: float = 370.0
 @export var stars_cnt: int = 2100
 @export var universe_speed: float = 0.01
+func create_universe_radius(universe_radius: float)->void:
+	get_universe_radius(universe_radius)+=increase_universe_radius(universe_radius)
 func update_nebula()->void:
 	create_nebula()=exists_universe_radius(universe_radius)
 func exists_universe_radius(universe_radius: float)->float:
