@@ -7,6 +7,8 @@ extends Node3D
 var speed_of_wind:float=1
 var optimized_speed:float=8.0
 var wind_variation:float=10.0
+func scale_wind_speed(speed_of_wind:float)->void:
+	speed_of_wind*=1
 func set_wind_variation(wind_variation:float)->void:
 	variation_of_wind=wind_variation
 func scale_wind_variation(wind_variation:float)->void:
