@@ -4,6 +4,8 @@ extends GPUParticles3D
 @export var amount:float=100
 @export var water_quality:Color="blue"
 @export var water_paritcles:float=1.0
+func get_water_particles(water_paritcles:float)->void:
+	particles_of_water=water_paritcles
 func scale_water_particles(water_paritcles:float)->void:
 	water_paritcles*=1
 func update_water_particles(water_paritcles:float)->void:
