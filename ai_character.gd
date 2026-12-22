@@ -3,6 +3,10 @@ extends Node3D
 
 enum State{IDLE,WALK,RUN,DODGE,ATTACK,SPRINT,TALK}
 @export var peceptronresp:String="Perceprton response"
+@export_group("AI NPC Orchestrator")
+@export var ochestrator:bool=true
+@export var is_hostile:bool=true
+@export var can_move:bool=true
 func _ready() -> void:
 	pass # Replace with function body.
 
