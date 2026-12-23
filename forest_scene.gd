@@ -7,6 +7,7 @@ extends Node3D
 var speed_of_wind:float=1
 var optimized_speed:float=8.0
 var wind_variation:float=10.0
+
 func max_wind_speed(wind_speed:float)->flaot:
 	while(wind_speed!=0):
 		if(wind_speed>0):wind_speed+=100
