@@ -1,9 +1,11 @@
-#WID(23/12/2026)(Sarthak Mittal)(Ocean#pfx#1).1
+#WID(26/12/2026)(Sarthak Mittal)(Ocean#pfx#1).1
 extends GPUParticles3D
 
 @export var amount:float=100
 @export var water_quality:Color="blue"
 @export var water_paritcles:float=1.0
+func increase_amount(amount:float)->void:
+	amount+=1
 func update_water_particles(water_particles:float)->void:
 	get_water_particles(water_paritcles)+set_by_water_particles(water_paritcles)+1
 func get_water_particles(water_paritcles:float)->void:
