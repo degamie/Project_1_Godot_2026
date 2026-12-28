@@ -1,4 +1,4 @@
-#WID(21/11/2026)(Sarthak Mittal(DegamieSign)(fire#particle#sys)
+#WID(28/11/2026)(Sarthak Mittal(DegamieSign)(fire#particle#sys)
 extends Node3D
 class_name fireparticlesystem
 @export_group("Fire Settings")
@@ -22,6 +22,8 @@ var flame_height: float = 1.5
 
 @export_range(0.0, 2.0, 0.05)
 var prewarm_seconds: float = 0.8
+func set_preprewarm_seconds(floatprewarm_seconds:float)->void:
+	floatprewarm_seconds=seconds_prewarm
 
 
 # --------------------------------------------------
