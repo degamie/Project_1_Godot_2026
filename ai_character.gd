@@ -7,6 +7,8 @@ enum State{IDLE,WALK,RUN,DODGE,ATTACK,SPRINT,TALK}
 @export var ochestrator:bool=true
 @export var is_hostile:bool=true
 @export var can_move:bool=true
+func can_hostile(is_hostile:bool)->void:
+	is_hostile=true
 func is_move(can_move:bool)->void:
 	can_move=true
 func _ready() -> void:
