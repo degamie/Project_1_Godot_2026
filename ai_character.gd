@@ -1,4 +1,4 @@
-#WID(22/11/2026)(Sarthak Mittal(DegamieSign)(AICharacter(perceptron)
+#WID(30/11/2026)(Sarthak Mittal(DegamieSign)(AICharacter(perceptron)
 extends Node3D
 
 enum State{IDLE,WALK,RUN,DODGE,ATTACK,SPRINT,TALK}
@@ -7,6 +7,8 @@ enum State{IDLE,WALK,RUN,DODGE,ATTACK,SPRINT,TALK}
 @export var ochestrator:bool=true
 @export var is_hostile:bool=true
 @export var can_move:bool=true
+func is_move(can_move:bool)->void:
+	can_move=true
 func _ready() -> void:
 	pass # Replace with function body.
 
