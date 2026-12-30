@@ -1,4 +1,4 @@
-#WID(25/12/2026)(Sarthak Mittal(DegamieSign)(Forest Renovator))
+#WID(30/12/2026)(Sarthak Mittal(DegamieSign)(Forest Renovator))
 extends Node3D
 
 @export var wind_speed:float=10.0
@@ -7,6 +7,9 @@ extends Node3D
 var speed_of_wind:float=1
 var optimized_speed:float=8.0
 var wind_variation:float=10.0
+func find_by_wind_variation(wind_variation:float)->void:
+	if(wind_time>0):check_wind_variation(wind_variation)
+	else: check_wind_variation(0)
 func scale_wind_paricles(wind_particles:float)->void:
 	wind_particles*=1
 func check_wind_variation(wind_variation:float)->float:
