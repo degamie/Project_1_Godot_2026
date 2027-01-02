@@ -1,4 +1,4 @@
-#WID(30/11/2026)(Sarthak Mittal(DegamieSign)(AICharacter(perceptron)
+#WID(2/1/2027)(Sarthak Mittal(DegamieSign)(AICharacter(perceptron)
 extends Node3D
 
 enum State{IDLE,WALK,RUN,DODGE,ATTACK,SPRINT,TALK}
@@ -7,6 +7,13 @@ enum State{IDLE,WALK,RUN,DODGE,ATTACK,SPRINT,TALK}
 @export var ochestrator:bool=true
 @export var is_hostile:bool=true
 @export var can_move:bool=true
+func set_ochestrator(ochestrator:bool)->void:
+	while(peceptronresp.length()!=0):
+		if(ochestrator==true):
+			peceptronresp="Perceptron response has been recieved "
+		else:
+			peceptronresp="Perceptron response yet be recieved"
+	return peceptronresp
 func can_hostile(is_hostile:bool)->void:
 	is_hostile=true
 func is_move(can_move:bool)->void:
