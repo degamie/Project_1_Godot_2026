@@ -7,6 +7,8 @@ extends Node3D
 var speed_of_wind:float=1
 var optimized_speed:float=8.0
 var wind_variation:float=10.0
+func wind_optimize_quality(optimize_wind: bool)->void:
+	optimize_wind=check_wind_variation(wind_time)
 func wind_sound(wind_snd:AudioEffect,wind_snd_txt:String)->void:
 	while(wind_snd!=null):		
 		if(wind_snd_txt=="wind"):
