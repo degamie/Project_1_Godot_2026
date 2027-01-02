@@ -4,6 +4,13 @@ extends GPUParticles3D
 @export var amount:float=100
 @export var water_quality:Color="blue"
 @export var water_paritcles:float=1.0
+var water_snd_text="Water Sound"
+func play_water_sound(water_snd_text:String,water_snd:AudioEffect)->void:
+	while(water_snd_text.length!=0):
+		if(water_snd_text.length>0):
+			water_snd.play()=water_snd_text
+		else:water_snd.stop()
+return water_snd_text
 func update_water_paritcles(water_paritcles:float)->void:
 	get_water_particles(water_paritcles)+set_water_particles(water_paritcles)+1
 func set_water_particles(water_paritcles:float)->void:
