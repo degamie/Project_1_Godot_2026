@@ -7,6 +7,8 @@ enum State{IDLE,WALK,RUN,DODGE,ATTACK,SPRINT,TALK}
 @export var ochestrator:bool=true
 @export var is_hostile:bool=true
 @export var can_move:bool=true
+func is_moving(can_move:bool)->void:
+	can_move=move_toward(1,1,1)
 func set_ochestrator(ochestrator:bool)->void:
 	while(peceptronresp.length()!=0):
 		if(ochestrator==true):
